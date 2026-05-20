@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Game Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <div id="name-section" class="container">
+            <div class="login-box" id="name-box">
+                <h2>Nome utente</h2>
+                <form id="name-form">
+                    <label for="name-input">Inserisci il tuo nome</label>
+                    <input type="text" id="name-input" placeholder="Inserisci il tuo nome" required>
+                    <button type="submit">Avanti</button>
+                </form>
+
+                <p id="error-message-name" class="error-message"></p>
+            </div>
+        </div>
+        <!-- CONTENUTO DOPO IL NOME -->
+
+        <div id="main-content">
+            <h1 class="text-fluo">Round: <span id="round-section">0</span></h1>
+            <div id="main-layout">
+                <section id="interaction-section">
+                    <h2 class="text-fluo">Seleziona una mossa</h2>
+                    <div id="btn-gioco-section">
+                        <button id="sasso" type="button" class="btn-gioco" value="sasso"></button>
+                        <button id="carta" type="button" class="btn-gioco" value="carta"></button>
+                        <button id="forbice" type="button" class="btn-gioco" value="forbice"></button>
+                    </div>
+                </section>
+                <section>
+                    <div>
+                        <p><span id="nome-utente"></span> hai scelto: <span id="tua-scelta" class="text-fluo"></span>
+                        </p>
+                        <p>Il computer ha scelto: <span id="computer-scelta" class="text-fluo"></span></p>
+                        <p>Risultato round: <span id="risultato" class="text-fluo"></span></p>
+                    </div>
+                </section>
+                <section id="punteggio-section">
+                    <h2 class="text-fluo">Punteggio:</h2>
+                    <p id="punteggio"></p>
+
+                </section>
+            </div>
+            <div class="container">
+                <div class="login-box" id="risultato-card">
+                    <h2 id="risultato-finale"></h2>
+                    <button type="button" id="ricomincia">Nuova partita</button>
+
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

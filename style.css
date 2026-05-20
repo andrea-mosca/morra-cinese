@@ -1,0 +1,151 @@
+/*general*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgba(0, 0, 0, 0.889);
+  color: white;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+}
+
+.text-fluo{
+  color: rgb(16, 224, 20);
+}
+
+/* verifica page */
+.login-box {
+  margin: 15% 0;
+  width: 300px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #f4f4f4;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  color: black;
+}
+.login-box h2 {
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: green;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.error-message {
+  margin-top: 10px;
+  color: red;
+}
+
+/*GAME PAGE*/
+#main-content{
+  display: none;
+  font-size: 2rem;
+}
+#main-layout{
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+
+}
+#main-layout section{
+  border: 3px solid white;
+  padding: 1rem;
+}
+#punteggio-section {
+  grid-column: span 2;
+  text-align: center;
+}
+
+#main-content>h1{
+  text-align: center;
+}
+
+#btn-gioco-section{
+  margin: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+
+}
+.btn-gioco{
+  padding: 1rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  flex-grow: 1;
+}
+
+#sasso{
+  background-image: url(./img/sasso.png);
+  background-color: greenyellow;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 150px;
+  height: 150px;
+  border: none;
+  
+}
+#carta{
+  background-image: url(./img/carta.png);
+  background-color: orange;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 150px;
+  height: 150px;
+
+  border: none;
+
+}
+#forbice{
+  background-image: url(./img/forbice.png);
+  background-color: red;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 150px;
+  height: 150px;
+
+  border: none;
+
+}
+
+#nome-utente{
+  text-transform: capitalize;
+}
+
+
+#risultato-card{
+  width: 300px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #f4f4f4;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  color: black;
+  display: none;
+}
+#risulato-finale{
+  font-size: 50px;
+
+}
